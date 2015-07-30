@@ -1,6 +1,6 @@
 **Table of Contents**
 
-* [Home](https://github.com/bllim/laravalid/wiki)
+* [About](https://github.com/bllim/laravalid/wiki)
 * [Installation](https://github.com/bllim/laravalid/wiki/Installation)
 * [Configuration](https://github.com/bllim/laravalid/wiki/Configuration)
 * [Usage](https://github.com/bllim/laravalid/wiki/Usage)
