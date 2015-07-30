@@ -1,0 +1,16 @@
+**Table of Contents**
+
+* [Home](https://github.com/bllim/laravalid/wiki)
+* [Installation](https://github.com/bllim/laravalid/wiki/Installation)
+* [Configuration](https://github.com/bllim/laravalid/wiki/Configuration)
+* [Usage](https://github.com/bllim/laravalid/wiki/Usage)
+ * [Example](https://github.com/bllim/laravalid/wiki/Example)
+* [Plugins](https://github.com/bllim/laravalid/wiki/Plugins)
+ * [Jquery Validation](https://github.com/bllim/laravalid/wiki/Jquery-Validation)
+* [Supported Rules](https://github.com/bllim/laravalid/wiki/Supported-Rules)
+* [Extending](https://github.com/bllim/laravalid/wiki/Extending)
+* [Contribution](https://github.com/bllim/laravalid/wiki/Contribution)
+ * [Known Issues](https://github.com/bllim/laravalid/wiki/Known-issues)
+ * [TODO](https://github.com/bllim/laravalid/wiki/TODO)
+* [Credits](https://github.com/bllim/laravalid/wiki/Credits)
+* [License](https://github.com/bllim/laravalid/wiki/License)
